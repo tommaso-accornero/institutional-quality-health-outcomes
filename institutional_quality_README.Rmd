@@ -18,7 +18,7 @@ and government spending relate to life expectancy across nations**
 Bank](https://img.shields.io/badge/Data-World_Bank-blue)](https://data.worldbank.org/)
 [![CPIA](https://img.shields.io/badge/Data-CPIA-lightblue)](https://www.worldbank.org/en/data)
 
-## 📊 Project Overview
+## Project Overview
 
 This project investigates a fundamental question in development
 economics and public health: **Does institutional quality matter more
@@ -34,13 +34,13 @@ models without geographic controls. Corruption remains significant
 across all specifications, while spending levels become largely
 irrelevant.
 
-## 🎯 Research Question
+## Research Question
 
 *To what extent do corruption in the public sector and investment in
 health and education account for variation in life expectancy across
 countries?*
 
-## 📁 Project Structure
+## Project Structure
 
 ```         
 institutional-quality-health-outcomes/
@@ -62,7 +62,7 @@ institutional-quality-health-outcomes/
     └── regression_diagnostics.png
 ```
 
-## 🔍 Methodology
+## Methodology
 
 ### Three-Stage Analysis
 
@@ -116,7 +116,7 @@ spending (% of GDP)
 classification (4 categories) - `Region` - Geographic region (7
 categories)
 
-## 📈 Key Findings
+## Key Findings
 
 ### 1. Descriptive Patterns
 
@@ -209,7 +209,7 @@ Life Expectancy = f(Corruption, Spending, REGION)
 0.007) ⬆️ - Latin America: +1.08 years (not significant) - South Asia:
 +0.14 years (not significant)
 
-## 💡 Interpretation & Implications
+## Interpretation & Implications
 
 ### Main Conclusion
 
@@ -273,7 +273,7 @@ history, disease burden, climate, infrastructure 4. **Convenience
 sample**: Not true random sample of all countries 5. **Subjective
 measure**: CPIA ratings based on expert judgment, not objective
 
-## 🔄 Reproducibility
+## Reproducibility
 
 ### Requirements
 
@@ -314,7 +314,7 @@ Total runtime: \~2-3 minutes (depending on system)
 -   The script expects a file named `life_expectancy.csv` with semicolon
     separator and European decimal format
 
-## 📚 References
+## References
 
 ### Academic Literature
 
@@ -337,7 +337,7 @@ This analysis builds on research examining institutions and development:
 -   World Bank. (2024). *Country Policy and Institutional Assessment
     (CPIA)*. Retrieved from <https://www.worldbank.org/en/data>
 
-## 👨‍💻 About
+## About
 
 **Author**: Tommaso Accornero\
 **Institution**: Universidad Carlos III de Madrid\
@@ -352,7 +352,7 @@ This analysis builds on research examining institutions and development:
 🐙 GitHub:
 [github.com/tommaso-accornero](https://github.com/tommaso-accornero)
 
-## 📝 License
+## License
 
 This project is available for educational and research purposes. Please
 cite appropriately if you use this analysis in your work.
